@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #293879, #9a56de);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+body.dark {
+  background: #131f3c;
+}
+
+#theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.name-container,
+.quiz-container,
+.result-container {
+  background: white;
+  width: 420px;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+body.dark .name-container,
+body.dark .quiz-container,
+body.dark .result-container {
+  background: #1e293b;
+  color: #f9fafb;
+}
+
+.name-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 15px 0;
+  border-radius: 8px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+body.dark .progress-bar {
+  background: #374151;
+}
+
+#progress {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #22d3ee, #3b82f6);
+  border-radius: 10px;
+}
+
+.timer-box {
+  background: #eef2ff;
+  color: #1e3a8a;
+  padding: 6px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+body.dark .timer-box {
+  background: #020617;
+  color: #f9fafb;
+}
+
+.options button {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.options button.correct {
+  background: #22c55e;
+  color: white;
+}
+
+.options button.wrong {
+  background: #ef4444;
+  color: white;
+}
+
+button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+#summary {
+  max-height: 250px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+#summary div {
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #cbd5f5;
+}
+
+body.dark #summary div {
+  border-bottom: 1px solid #475569;
+}
+
+
+
+
+
